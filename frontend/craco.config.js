@@ -61,6 +61,36 @@ let webpackConfig = {
 };
 
 webpackConfig.devServer = (devServerConfig) => {
+  // Translate legacy react-scripts hooks (onBeforeSetupMiddleware /
+  // onAfterSetupMiddleware) to webpack-dev-server v5's setupMiddlewares,
+  // since the hoisted webpack-dev-server@5 no longer accepts those props.
+  const legacyBefore = devServerConfig.onBeforeSetupMiddleware;
+  const legacyAfter = devServerConfig.onAfterSetupMiddleware;
+  if (legacyBefore || legacyAfter) {
+    delete devServerConfig.onBeforeSetupMiddleware;
+    delete devServerConfig.onAfterSetupMiddleware;
+    const existingSetup = devServerConfig.setupMiddlewares;
+    devServerConfig.setupMiddlewares = (middlewares, devServer) => {
+      if (legacyBefore) legacyBefore(devServer);
+      if (existingSetup) middlewares = existingSetup(middlewares, devServer);
+      if (legacyAfter) legacyAfter(devServer);
+      return middlewares;
+    };
+  }
+
+  // Translate v4 `https` to v5 `server` option.
+  if ('https' in devServerConfig) {
+    const httpsVal = devServerConfig.https;
+    delete devServerConfig.https;
+    if (httpsVal && typeof httpsVal === 'object') {
+      devServerConfig.server = { type: 'https', options: httpsVal };
+    } else if (httpsVal === true) {
+      devServerConfig.server = 'https';
+    } else {
+      devServerConfig.server = 'http';
+    }
+  }
+
   // Add health check endpoints if enabled
   if (config.enableHealthCheck && setupHealthEndpoints && healthPluginInstance) {
     const originalSetupMiddlewares = devServerConfig.setupMiddlewares;

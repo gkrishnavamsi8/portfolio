@@ -1,0 +1,78 @@
+KRISHNA VAMSI GANGISETTY
+Software Developer — Java · Cloud · AI Engineering
+Email: gangisettykrishnavamsi@gmail.com
+
+================================================================================
+SUMMARY
+================================================================================
+Backend-focused Software Developer with hands-on experience designing
+distributed, event-driven systems at Amdocs across Comcast and AT&T telecom
+platforms. Specializes in Java 17, Spring Boot, Kafka, and cloud-native
+delivery on AWS, Kubernetes, and OpenShift. Actively expanding into applied
+AI engineering — building developer-productivity tooling, MCP servers, and
+RAG pipelines with Spring AI.
+
+================================================================================
+EXPERIENCE
+================================================================================
+Software Developer — Amdocs                                       2022 — Present
+  Telecom Platforms · Comcast & AT&T
+
+  - Designed and shipped Java 17 / Spring Boot microservices powering order
+    orchestration across Comcast and AT&T telecom platforms.
+  - Built event-driven flows on Apache Kafka with idempotent consumers,
+    schema-registry contracts, and replay tooling.
+  - Led cloud migration of legacy services to AWS + OpenShift with Helm-based
+    deployments, blue/green rollouts, and full observability.
+  - Mentored junior engineers and ran design reviews for distributed-systems
+    patterns: saga, outbox, CQRS, circuit breaking.
+
+  Stack: Java 17, Spring Boot, Kafka, AWS, OpenShift, Kubernetes, Jenkins
+
+Applied AI Engineering — Side Projects & Research                 2024 — Present
+
+  - Built an AI-powered developer productivity platform using Spring AI + RAG
+    over internal documentation.
+  - Authored MCP servers exposing internal tools to AI agents in a safe,
+    auditable way.
+  - Published an IEEE research paper applying AI/ML to real-world engineering
+    problems.
+
+  Stack: Spring AI, MCP, Python, LangChain, OpenAI
+
+================================================================================
+SELECTED PROJECTS
+================================================================================
+1. AI-Powered Developer Productivity Platform
+   Internal platform augmenting engineering workflows with LLM agents, RAG
+   over private docs, and IDE-integrated copilots.
+
+2. Kafka Event-Driven Microservices Platform
+   High-throughput event backbone powering telecom order orchestration with
+   millions of events per day.
+
+3. Cloud Migration & Telecom Service Orchestration Platform
+   Re-platformed legacy Comcast & AT&T workloads onto AWS + OpenShift with
+   containerized Spring Boot microservices and full CI/CD.
+
+4. MCP Server & AI Engineering Tooling Suite
+   Custom Model Context Protocol servers exposing internal APIs, databases,
+   and runbooks to AI agents.
+
+================================================================================
+TECH STACK
+================================================================================
+Languages:        Java 17, Python, TypeScript, SQL, Bash
+Frameworks:       Spring Boot, Spring Cloud, Spring AI, FastAPI, Hibernate, JUnit
+Cloud / DevOps:   AWS (EC2, S3, Lambda, EKS), Kubernetes, OpenShift, Docker,
+                  Helm, Terraform, Jenkins, GitHub Actions
+AI / ML:          RAG, MCP, LangChain, Spring AI, OpenAI/Anthropic APIs, Vector DBs
+Data / Messaging: Apache Kafka, PostgreSQL, MongoDB, Redis, Elasticsearch, Avro
+Observability:    Prometheus, Grafana, Splunk, Dynatrace, OpenTelemetry
+
+================================================================================
+RESEARCH & CERTIFICATIONS
+================================================================================
+- IEEE Research Publication — Applied AI/ML
+- AWS Certified — Solutions Architect track
+- Spring Professional / Spring AI specialization
