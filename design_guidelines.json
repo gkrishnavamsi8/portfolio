@@ -1,0 +1,131 @@
+{
+  "project_name": "Krishna Vamsi Gangisetty Portfolio",
+  "theme": "dark",
+  "archetype": "5 (Luxury / Premium SaaS Tech)",
+  "vibe": "Dark Techy, Developer-Focused, Modern SaaS-inspired (Stripe, Databricks, AWS)",
+  "colors": {
+    "background": "#020817",
+    "surface": "#0F172A",
+    "surface_glass": "rgba(15, 23, 42, 0.6)",
+    "border": "#1E293B",
+    "border_glow": "rgba(59, 130, 246, 0.5)",
+    "primary": "#3B82F6",
+    "primary_hover": "#60A5FA",
+    "accent": "#0EA5E9",
+    "text_primary": "#F8FAFC",
+    "text_secondary": "#94A3B8",
+    "text_muted": "#64748B"
+  },
+  "typography": {
+    "headings": {
+      "font_family": "Outfit, sans-serif",
+      "weights": ["400", "700", "900"],
+      "tracking": "tracking-tight",
+      "h1": "text-4xl sm:text-5xl lg:text-6xl font-black",
+      "h2": "text-2xl sm:text-3xl lg:text-4xl font-bold",
+      "h3": "text-xl sm:text-2xl font-semibold"
+    },
+    "body": {
+      "font_family": "IBM Plex Sans, sans-serif",
+      "weights": ["400", "500"],
+      "sizes": "text-base sm:text-lg text-slate-300 leading-relaxed"
+    },
+    "mono_labels": {
+      "font_family": "JetBrains Mono, monospace",
+      "usage": "Overlines, Tech stack tags, Code snippets",
+      "sizes": "text-xs sm:text-sm tracking-[0.1em] uppercase"
+    }
+  },
+  "layout_and_spacing": {
+    "container": "max-w-7xl mx-auto px-6 md:px-12",
+    "section_spacing": "py-24 md:py-32",
+    "grid_system": "Bento Grid System for Projects and Skills",
+    "cards": {
+      "padding": "p-6 md:p-8",
+      "border_radius": "rounded-2xl",
+      "border": "border border-slate-800",
+      "background": "bg-slate-900/50 backdrop-blur-sm"
+    }
+  },
+  "surface_strategies": {
+    "navigation": "Crystal Glassmorphism (backdrop-blur-xl bg-slate-950/60 border-b border-slate-800) with z-50 sticky positioning.",
+    "cards": "Neumorphic/Technical mix: Deep slate background, 1px solid border (border-slate-800), subtle inner top glow (box-shadow: inset 0 1px 0 rgba(255,255,255,0.05)).",
+    "hover_effects": "Tracing beam or border glow (e.g., hover:border-blue-500/50 hover:shadow-[0_0_20px_rgba(59,130,246,0.15)]) and slight upward translation (-translate-y-1)."
+  },
+  "motion_and_interactions": {
+    "scroll": "Lenis for smooth scrolling (MANDATORY).",
+    "animations": "Framer Motion for staggered entrances (lists, timeline, grid).",
+    "background_effect": "TSParticles or React Force Graph 3D for subtle distributed systems/cloud network nodes/particles. Must have low opacity (e.g., 0.15) to not distract text."
+  },
+  "icons_and_assets": {
+    "icon_library": "lucide-react (primary) and @phosphor-icons/react (for rich technical icons).",
+    "images": [
+      {
+        "category": "hero_background_texture",
+        "url": "https://images.pexels.com/photos/37730211/pexels-photo-37730211.jpeg",
+        "description": "Server rack dark neon blue - to be used with very heavy dark overlay (e.g., bg-slate-950/90) or mix-blend-overlay for subtle texture."
+      },
+      {
+        "category": "project_placeholder",
+        "url": "https://images.unsplash.com/photo-1518773553398-650c184e0bb3",
+        "description": "Code screen terminal dark theme."
+      },
+      {
+        "category": "project_placeholder_2",
+        "url": "https://images.pexels.com/photos/7325498/pexels-photo-7325498.jpeg",
+        "description": "Close-up of programming code."
+      }
+    ]
+  },
+  "sections_and_components": [
+    {
+      "id": "hero",
+      "components": ["HeroText", "TSParticlesBackground", "PrimaryCTA", "SecondaryCTA"],
+      "instructions": "Full height (min-h-[90vh]). Name 'Krishna Vamsi Gangisetty' as H1, tagline 'Software Developer building scalable backend systems with Java, Microservices, Cloud, and AI-powered engineering solutions' as H2/Body. Use JetBrains Mono for a 'Hello World' or role label. Primary CTA uses solid brand blue, Secondary CTA is outlined/glass. Background must feature interactive particle nodes mimicking distributed systems. Include Resume Download button here."
+    },
+    {
+      "id": "projects",
+      "components": ["BentoGrid", "ProjectCard", "TechTags"],
+      "instructions": "Showcase the 4 featured projects: 1) AI-Powered Developer Productivity Platform, 2) Kafka Event-Driven Microservices Platform, 3) Cloud Migration & Telecom Service Orchestration Platform, 4) MCP Server & AI Engineering Tooling Suite. Use Mode A (Tetris Grid) for visual tension. Cards should have hover state that illuminates borders. Include tech tags (JetBrains Mono, small pill shape)."
+    },
+    {
+      "id": "skills",
+      "components": ["Tabs", "SkillPills", "Grid"],
+      "instructions": "Grouped into Languages, Frameworks, Cloud/DevOps, AI/ML, Databases/Messaging. Use Shadcn Tabs to switch categories, or a dense interactive grid with Phosphor icons."
+    },
+    {
+      "id": "experience",
+      "components": ["TimelineLine", "TimelineNode", "ExperienceCard"],
+      "instructions": "Vertical timeline. Featured Experience: Software Developer at Amdocs; Comcast & AT&T Telecom Platforms. Highlight roles and specific tech used (Java 17, Spring Boot, Kafka, Kubernetes, AWS, OpenShift). Left/right alternating layout on desktop, standard left-aligned on mobile."
+    },
+    {
+      "id": "certifications_research",
+      "components": ["Card", "ExternalLinkIcon"],
+      "instructions": "Highlight IEEE Research Publication in AI/ML and any relevant certs. Visually distinct from projects, maybe smaller bento squares."
+    },
+    {
+      "id": "blog",
+      "components": ["ArticleList", "HoverRow"],
+      "instructions": "Clean, tabular list of technical articles. Emulate the aesthetic of a developer terminal or clear technical log."
+    },
+    {
+      "id": "contact",
+      "components": ["ShadcnForm", "Input", "Textarea", "SubmitButton"],
+      "instructions": "Name, Email, Company, Message. Uses Shadcn form components but heavily customized to match the dark theme (bg-slate-900 border-slate-800 focus:ring-blue-500). Saves to DB."
+    }
+  ],
+  "accessibility_and_testing": {
+    "contrast": "Ensure text-to-background contrast ratio meets WCAG AA (at least 4.5:1 for body).",
+    "testing_attributes": "All interactive elements (buttons, form inputs, links, tabs) MUST include data-testid attributes (e.g., data-testid='contact-submit-button', data-testid='download-resume-button', data-testid='project-card-1')."
+  },
+  "instructions_to_main_agent": [
+    "Install required dependencies: framer-motion, @tsparticles/react, tsparticles, @studio-freight/lenis, @phosphor-icons/react, lucide-react.",
+    "Initialize Shadcn UI and add components: button, card, input, textarea, form, tabs.",
+    "Override default Tailwind config with the specified colors and fonts (Outfit, IBM Plex Sans, JetBrains Mono). Add these fonts via Google Fonts in index.html.",
+    "Implement the TSParticles background in the Hero section to fulfill the 'distributed systems/cloud/AI vibe'. Set it to a subtle blue/slate color so it doesn't distract.",
+    "Ensure all Grid layouts follow the 'Direct Children Only' rule for framer-motion animations.",
+    "Construct the UI entirely with Tailwind CSS and React/JSX. Do not use generic placeholder text; use the specific projects and experience listed in the problem statement.",
+    "Ensure the application is mobile-first responsive, handling the timeline and bento grids gracefully on small screens.",
+    "Integrate the provided image URLs as backgrounds or thumbnails where appropriate, ensuring they have the correct overlays for text readability."
+  ]
+}
